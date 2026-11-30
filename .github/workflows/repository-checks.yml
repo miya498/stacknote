@@ -26,3 +26,35 @@ jobs:
             BASE_SHA=$(git hash-object -t tree -w /dev/null)
           fi
           git diff --check "$BASE_SHA" HEAD --
+
+  toolchain:
+    name: Check development toolchain
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version-file: .java-version
+          check-latest: true
+      - name: Install and verify development tools
+        run: |
+          pnpm_version="$(cat .pnpm-version)"
+          npm install --global "pnpm@$pnpm_version"
+
+          node --version
+          pnpm --version
+          javac -version
+
+          test "$(node --version)" = "v$(cat .nvmrc)"
+          test "$(pnpm --version)" = "$pnpm_version"
+          expected_javac="javac $(cat .java-version)"
+          actual_javac="$(javac -version)"
+          [[ "$actual_javac" == "$expected_javac" || "$actual_javac" == "$expected_javac".* ]]

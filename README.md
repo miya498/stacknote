@@ -21,7 +21,7 @@ StackNoteは、エンジニア向けの個人専用ナレッジ管理Webアプ�
 
 | Layer | Technology |
 |---|---|
-| Frontend | React, TypeScript, Vite |
+| Frontend | Node.js 24, pnpm, React, TypeScript, Vite |
 | UI | shadcn/ui, Tailwind CSS |
 | Backend | Java 21, Spring Boot |
 | Database | PostgreSQL |
@@ -34,6 +34,7 @@ StackNoteは、エンジニア向けの個人専用ナレッジ管理Webアプ�
 ## Documentation
 
 - [要件定義書](docs/requirements.md)
+- [開発ガイド](docs/development-guide.md)
 
 ## Development Goals
 
@@ -45,4 +46,4 @@ StackNoteは、エンジニア向けの個人専用ナレッジ管理Webアプ�
 
 ## Status
 
-Under Developmen
+Under Development
