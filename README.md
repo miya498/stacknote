@@ -45,4 +45,4 @@ StackNoteは、エンジニア向けの個人専用ナレッジ管理Webアプ�
 
 ## Status
 
-Under Development
+Under Developmen
