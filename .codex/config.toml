@@ -1,0 +1,3 @@
+# StackNote のプロジェクト設定
+# モデルは各開発者の Codex 設定に従う。
+model_reasoning_effort = "medium"

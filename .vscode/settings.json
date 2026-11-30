@@ -1,0 +1,5 @@
+"github.copilot.chat.commitMessageGeneration.instructions": [
+  {
+    "text": "コミットメッセージは日本語で簡潔に記述してください。Conventional Commitsに従ってください。"
+  }
+]
