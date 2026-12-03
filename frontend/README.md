@@ -4,18 +4,18 @@ StackNoteのフロントエンドアプリケーションです。
 
 ## 技術スタック
 
-| 技術 | 用途 |
-|---|---|
-| Node.js 24 | 開発・ビルド実行環境 |
-| pnpm | パッケージ管理 |
-| React 19 | UI構築 |
-| TypeScript 6 | 型安全性 |
-| Vite 8 | 開発サーバー・ビルド |
-| Tailwind CSS 4 | スタイリング |
-| shadcn/ui | 共通UIコンポーネント |
-| Base UI | UIプリミティブ |
-| ESLint 10 | 静的解析 |
-| Prettier 3 | コード整形 |
+| 技術           | 用途                 |
+| -------------- | -------------------- |
+| Node.js 24     | 開発・ビルド実行環境 |
+| pnpm           | パッケージ管理       |
+| React 19       | UI構築               |
+| TypeScript 6   | 型安全性             |
+| Vite 8         | 開発サーバー・ビルド |
+| Tailwind CSS 4 | スタイリング         |
+| shadcn/ui      | 共通UIコンポーネント |
+| Base UI        | UIプリミティブ       |
+| ESLint 10      | 静的解析             |
+| Prettier 3     | コード整形           |
 
 ## 開発環境の準備
 
@@ -39,16 +39,16 @@ pnpm dev
 
 ## 開発コマンド
 
-| コマンド | 説明 |
-|---|---|
-| `pnpm dev` | 開発サーバー起動 |
-| `pnpm typecheck` | TypeScriptの型チェック |
-| `pnpm lint` | ESLintによる静的解析 |
-| `pnpm lint:fix` | 修正可能なLintエラーの修正 |
-| `pnpm format` | Prettierによるコード整形 |
-| `pnpm format:check` | コード整形状態の確認 |
-| `pnpm build` | 型チェック・本番ビルド |
-| `pnpm preview` | ビルド成果物のプレビュー |
+| コマンド            | 説明                       |
+| ------------------- | -------------------------- |
+| `pnpm dev`          | 開発サーバー起動           |
+| `pnpm typecheck`    | TypeScriptの型チェック     |
+| `pnpm lint`         | ESLintによる静的解析       |
+| `pnpm lint:fix`     | 修正可能なLintエラーの修正 |
+| `pnpm format`       | Prettierによるコード整形   |
+| `pnpm format:check` | コード整形状態の確認       |
+| `pnpm build`        | 型チェック・本番ビルド     |
+| `pnpm preview`      | ビルド成果物のプレビュー   |
 
 ## ディレクトリ構成
 
