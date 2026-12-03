@@ -112,7 +112,7 @@ AIは技術解説・設計相談・コードレビュー・調査補助に活用
 
 ## Status
 
-Under Development — Requirements Review
+Under Development — Environment Setup
 
 ## Backend Development
 
@@ -125,7 +125,7 @@ Under Development — Requirements Review
 
 ```bash
 cd backend
-./gradlew bootRun --args='--spring.profiles.active=local'
+./gradlew bootRun --args='--spring.profiles.active=dev'
 ```
 
 Application URL: http://localhost:8080
@@ -162,12 +162,12 @@ Application URL: http://localhost:8080
 
 | Profile | Purpose | Database |
 |---|---|---|
-| local | ローカル開発 | H2（暫定） |
+| dev | ローカル開発 | H2（暫定） |
 | test | 自動テスト | H2（暫定） |
 
 ### Coding Standards
 
-- インデント：4スペース
+- インデント：Javaは4スペース、その他は2スペース
 - 最大行長：120文字（規定の除外あり）
 - ワイルドカードimport禁止
 - 未使用import禁止
