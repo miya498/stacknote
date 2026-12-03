@@ -113,3 +113,64 @@ AIは技術解説・設計相談・コードレビュー・調査補助に活用
 ## Status
 
 Under Development — Requirements Review
+
+## Backend Development
+
+### Requirements
+
+- Java 21
+- Gradle Wrapper（Gradleの個別インストールは不要）
+
+### Run
+
+```bash
+cd backend
+./gradlew bootRun --args='--spring.profiles.active=local'
+```
+
+Application URL: http://localhost:8080
+
+### Build
+
+```bash
+./gradlew clean build
+```
+
+### Test
+
+```bash
+./gradlew test
+```
+
+### Lint
+
+```bash
+./gradlew checkstyleMain checkstyleTest
+```
+
+### Package Structure
+
+機能単位（Package by Feature）でパッケージを構成し、各機能内でController・Service・Repositoryの責務を分離する。
+
+### Database
+
+現時点ではローカル開発・テストにH2 Databaseを暫定的に使用する。
+
+今後、ローカル開発環境にはPostgreSQL、DB統合テストにはTestcontainersを導入する。
+
+### Profiles
+
+| Profile | Purpose | Database |
+|---|---|---|
+| local | ローカル開発 | H2（暫定） |
+| test | 自動テスト | H2（暫定） |
+
+### Coding Standards
+
+- インデント：4スペース
+- 最大行長：120文字（規定の除外あり）
+- ワイルドカードimport禁止
+- 未使用import禁止
+- Checkstyleによる自動検査
+
+Checkstyleの設定は `backend/config/checkstyle/checkstyle.xml` で管理する。
