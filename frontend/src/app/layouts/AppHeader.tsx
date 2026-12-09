@@ -1,4 +1,3 @@
-
 import { SidebarTrigger } from '@/shared/ui/sidebar'
 
 export function AppHeader() {
@@ -6,9 +5,7 @@ export function AppHeader() {
     <header className="flex h-14 shrink-0 items-center gap-3 border-b px-4">
       <SidebarTrigger />
 
-      <span className="font-semibold">
-        StackNote
-      </span>
+      <span className="font-semibold">StackNote</span>
     </header>
   )
 }

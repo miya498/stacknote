@@ -3,10 +3,7 @@ import { Outlet } from 'react-router'
 import { AppHeader } from './AppHeader'
 import { AppSidebar } from './AppSidebar'
 
-import {
-  SidebarInset,
-  SidebarProvider,
-} from '@/shared/ui/sidebar'
+import { SidebarInset, SidebarProvider } from '@/shared/ui/sidebar'
 
 export function AppLayout() {
   return (
