@@ -1,3 +1,4 @@
+import { ThemeToggle } from '@/shared/theme/ThemeToggle'
 import { SidebarTrigger } from '@/shared/ui/sidebar'
 
 export function AppHeader() {
@@ -6,6 +7,10 @@ export function AppHeader() {
       <SidebarTrigger />
 
       <span className="font-semibold">StackNote</span>
+
+      <div className='ml-auto'>
+        <ThemeToggle />
+      </div>
     </header>
   )
 }
