@@ -1,4 +1,3 @@
-
 import {
     ApiError,
     InvalidResponseError,
@@ -9,7 +8,7 @@ import {
   
   const API_BASE_URL = '/api/v1'
   
-  export async function apiClient<T>(
+ export async function apiClient<T>(
     path: string,
     options: ApiRequestOptions = {},
   ): Promise<T> {

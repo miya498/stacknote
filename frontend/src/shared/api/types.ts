@@ -15,7 +15,7 @@ export type ApiProblem = {
 
 export type ApiRequestOptions = Omit<
     RequestInit,
-    'body' | 'credential' | 'redirect'
+    'body' | 'credentials' | 'redirect'
 > & {
     body?: unknown
 }
