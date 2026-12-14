@@ -2,14 +2,7 @@ import { ApiError, NetworkError } from '@/shared/api/api-error'
 
 const MAX_RETRIES = 2
 
-export function shouldRetry(
-  failureCount: number,
-  error: unknown,
-): boolean {
-  if (failureCount >= MAX_RETRIES) {
-    return false
-  }
-
+export function isRetryableError(error: unknown): boolean {
   if (error instanceof NetworkError) {
     return true
   }
@@ -19,4 +12,14 @@ export function shouldRetry(
   }
 
   return false
+}
+
+export function shouldRetry(
+  failureCount: number,
+  error: unknown,
+): boolean {
+  return (
+    failureCount < MAX_RETRIES &&
+    isRetryableError(error)
+  )
 }
