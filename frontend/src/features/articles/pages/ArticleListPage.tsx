@@ -1,15 +1,24 @@
+import { ApiError } from '@/shared/api/api-error';
 import { useQuery } from '@tanstack/react-query'
 
-async function fetchArticles() {
+async function fetchArticles(): Promise<
+  { id: number; title: string }[]
+> {
   console.log('記事データを取得します')
 
-  await new Promise((resolve) => setTimeout(resolve, 1500))
+  await new Promise((resolve) => setTimeout(resolve, 500))
 
-  return [
-    { id: 1, title: 'Spring Boot入門' },
-    { id: 2, title: 'React Hooksの使い方' },
-    { id: 3, title: 'PostgreSQLの基礎' },
-  ]
+  throw new ApiError(
+    503,
+    'UNAUTHENTICATED',
+    '認証が必要です',
+  )
+
+  // return [
+  //   { id: 1, title: 'Spring Boot入門' },
+  //   { id: 2, title: 'React Hooksの使い方' },
+  //   { id: 3, title: 'PostgreSQLの基礎' },
+  // ]
 }
 
 export function ArticleListPage() {
