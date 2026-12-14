@@ -16,6 +16,8 @@ export function ArticleListPage() {
   const { data, isPending, isFetching, isError } = useQuery({
     queryKey: ['articles'],
     queryFn: fetchArticles,
+    staleTime: 30 * 1000,
+    gcTime: 60 * 1000,
   })
 
   if (isPending) {
